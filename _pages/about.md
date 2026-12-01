@@ -25,6 +25,8 @@ I’m always open to discussions and collaborations—please feel free to reach 
 
 
 # 🔥 News
+- *2026.12*: 🎉🎉 One paper was accepted to AAAI 2027.
+- *2026.09*: 🎉🎉 IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems. We release IQuest-Q1. A sparse Mixture-of-Experts model with 320B total parameters and 15B activated, it combines general and coding agent capabilities with efficient compute for medium- and long-horizon tasks.
 - *2026.07*: 🎉🎉 AI4AI at Scale: A Full-Pipeline System for Enhancing LLM Agentic Capabilities by **XYZ Team** reports strong results on BrowseComp and Humanity’s Last Exam: 78.8% / 51.1% for XYZ-Aquila-mini and 84.8% / 53.3% for XYZ-Aquila-pro.
 - *2025.06*: 🎉🎉 One paper was accepted to ICCV 2025.
 
@@ -39,7 +41,7 @@ You can also use google scholar badge <a href='https://scholar.google.com/citati
 
 [**arXiv**] PBSD: Privileged Bayesian Self-Distillation for Long-Horizon Credit Assignment. **Yang Tian**, Rui Wang, Xumeng Wen, Junjie Li, Shizhao Sun, Lei Song, Jiang Bian, Bo Zhao. [**Paper**](https://arxiv.org/abs/2606.09348)
 
-[**arXiv**] Beyond Function Calling: Benchmarking Tool-Using Agents under Tool-Environment Unreliability. **Yang Tian**, Zhengpeng Shi, Yu Zhou, Bo Zhao. [**Paper**](https://arxiv.org/abs/2606.25819)
+[**AAAI 2027**] Beyond Function Calling: Benchmarking Tool-Using Agents under Tool-Environment Unreliability. **Yang Tian**, Zhengpeng Shi, Yu Zhou, Bo Zhao. [**Paper**](https://arxiv.org/abs/2606.25819)
 
 [**EMNLP 2026**] TimeScope: Towards Task-Oriented Temporal Grounding In Long Videos. Xiangrui Liu, Minghao Qin, Yan Shu, Zhengyang Liang, **Yang Tian**, Chen Jason Zhang, Bo Zhao, Zheng Liu. [**Paper**](https://arxiv.org/abs/2509.26360)
 
