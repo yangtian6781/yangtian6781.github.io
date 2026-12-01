@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I’m Yang Tian (Chinese name: 田扬), a first-year Master’s student at Shanghai Jiao Tong University.
+Hi! I’m Yang Tian (Chinese name: 田扬), a second-year Master’s student at Shanghai Jiao Tong University.
 
 My research focuses on AI Agent and Multimodal Large Language Models, with an interest in building intelligent systems that can understand and reason across text and visual information.
 
